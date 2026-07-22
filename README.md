@@ -1,3 +1,4 @@
+<img width="1919" height="1079" alt="narrative-portfolio-website" src="https://github.com/user-attachments/assets/22a28240-b371-4e78-aa83-7a2a1d2a94b4" />
 # Alex Mercer — Narrative Portfolio
 
 A premium, highly interactive portfolio built for **Alex Mercer**, a hybrid product designer and frontend engineer. The application features elegant typography, rich dark-mode aesthetics, fluid micro-interactions, smooth scrolling, and dynamic layout systems.
